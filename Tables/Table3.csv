@@ -1,0 +1,9 @@
+Corner,"(\alpha,\beta,\gamma)",\lambda_P,\lambda_B,\lambda_U
+E_1,"(0,0,0)",p,D,f_u-C_u
+E_2,"(0,0,1)",p+R_{p2},D+B,C_u-f_u
+E_3,"(0,1,0)",p,-D,-C_u
+E_4,"(0,1,1)",p,-D-B,C_u
+E_5,"(1,0,0)",-p,S,Z
+E_6,"(1,0,1)",-p-R_{p2},T,-Z
+E_7,"(1,1,0)",-p,-S,-C_u
+E_8,"(1,1,1)",-p,-T,C_u

@@ -1,0 +1,20 @@
+Set  1   max endpoint difference 6.31e-227
+Set  2   max endpoint difference 2.349e-10
+Set  3   max endpoint difference 1.034e-226
+Set  4   max endpoint difference 3.404e-227
+Set  5   max endpoint difference 6.381e-227
+Set  6   max endpoint difference 3.566e-227
+Set  7   max endpoint difference 0
+Set  8   max endpoint difference 3.94e-07
+Set  9   max endpoint difference 0
+Set 10   max endpoint difference 2.159e-226
+Set 11   max endpoint difference 0
+Set 12   max endpoint difference 5.475e-227
+1 counts (array([0., 3., 7.]), array([ 44, 352, 264], dtype=int64)) mixed cells 0
+2 counts (array([0., 2., 6., 7.]), array([152, 220, 144, 144], dtype=int64)) mixed cells 0
+3 counts (array([0., 2., 3., 7.]), array([96, 20, 16, 84], dtype=int64)) mixed cells 0
+4 counts (array([0., 1., 2.]), array([ 8, 16, 48], dtype=int64)) mixed cells 0
+All checks passed.
+Settlement checks passed. 1331 exact identities. HPV break-even 7/36. Reporting cutoff 1/50 at rho=1/5.
+All three indifference surfaces verified.
+Figures 1 to 8 and F.1 complete.

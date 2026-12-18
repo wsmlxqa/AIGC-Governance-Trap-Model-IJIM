@@ -1,0 +1,9 @@
+Input,Meaning
+"u_1,u_2\in[0,1]",Initial screening effectiveness and conditional verification capacity during distribution.
+"C_{p1},C_{p2}",Common screening cost and incremental cost of proactive moderation.
+"R_{p1},R_{p2}",Common loss on violations and added loss on reported violations under passive moderation.
+f_p,Expected penalty for relying on baseline screening alone.
+"E_m,E_u,C_b","Net compliant return, gross return from violating and cost of producing a violating clip."
+"f_{b1},f_{b2},R_b","Creator sanction triggered by either channel, additional platform sanction under verification and reputation loss from a report."
+"V_m,V_d",User value from compliant content and gross loss from a violation.
+"C_u,f_u","Cost of checking and reporting, and redress received for a violation."

@@ -1,0 +1,9 @@
+Platform action,Actions,Platform,Creator,User
+Proactive,"C,R",P,E_m,V_m-C_u
+Proactive,"C,S",P,E_m,V_m
+Proactive,"V,R",P-R_{p1},A'-F-f_{b1}-R_b,-L'-C_u+f_u
+Proactive,"V,S",P-R_{p1},A'-F-u_2 f_{b1},-L'+u_2 f_u
+Passive,"C,R",N,E_m,V_m-C_u
+Passive,"C,S",N,E_m,V_m
+Passive,"V,R",N-R_{p1}-R_{p2},A-C_b-f_{b1}-R_b,-L-C_u+f_u
+Passive,"V,S",N-R_{p1},A-C_b,-L
